@@ -1,0 +1,15 @@
+/workspaces/C-sharp-Test/MyProgram/obj/Debug/net8.0/MyProgram.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/C-sharp-Test/MyProgram/obj/Debug/net8.0/MyProgram.AssemblyInfoInputs.cache
+/workspaces/C-sharp-Test/MyProgram/obj/Debug/net8.0/MyProgram.AssemblyInfo.cs
+/workspaces/C-sharp-Test/MyProgram/obj/Debug/net8.0/MyProgram.csproj.CoreCompileInputs.cache
+/workspaces/C-sharp-Test/MyProgram/obj/Debug/net8.0/MyProgram.sourcelink.json
+/workspaces/C-sharp-Test/MyProgram/bin/Debug/net8.0/MyProgram
+/workspaces/C-sharp-Test/MyProgram/bin/Debug/net8.0/MyProgram.deps.json
+/workspaces/C-sharp-Test/MyProgram/bin/Debug/net8.0/MyProgram.runtimeconfig.json
+/workspaces/C-sharp-Test/MyProgram/bin/Debug/net8.0/MyProgram.dll
+/workspaces/C-sharp-Test/MyProgram/bin/Debug/net8.0/MyProgram.pdb
+/workspaces/C-sharp-Test/MyProgram/obj/Debug/net8.0/MyProgram.dll
+/workspaces/C-sharp-Test/MyProgram/obj/Debug/net8.0/refint/MyProgram.dll
+/workspaces/C-sharp-Test/MyProgram/obj/Debug/net8.0/MyProgram.pdb
+/workspaces/C-sharp-Test/MyProgram/obj/Debug/net8.0/MyProgram.genruntimeconfig.cache
+/workspaces/C-sharp-Test/MyProgram/obj/Debug/net8.0/ref/MyProgram.dll
