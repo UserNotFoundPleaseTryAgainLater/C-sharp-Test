@@ -13,7 +13,8 @@ public class Program
     public static void Main()
     {
         System.Console.WriteLine("Hello World!");
-        public static int square = Square(num);
+        int square = Square(num);
         System.Console.WriteLine($"{square}");
     }
 }
+
